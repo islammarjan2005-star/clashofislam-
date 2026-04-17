@@ -1,0 +1,52 @@
+[
+  {
+    "kind": "tent",
+    "label": "Tent",
+    "description": "Starter housing. Produces dates slowly.",
+    "color": 13467750,
+    "branch": "fiqh_akhlaq",
+    "baseCost": { "bricks": 10 },
+    "baseProduction": { "dates": 0.3 },
+    "upgradeScale": 1.55
+  },
+  {
+    "kind": "well",
+    "label": "Well",
+    "description": "Irrigation and a small seed of geography.",
+    "color": 4497093,
+    "branch": "golden_age",
+    "baseCost": { "bricks": 15 },
+    "baseProduction": { "dates": 0.5, "scrolls": 0.1 },
+    "upgradeScale": 1.5
+  },
+  {
+    "kind": "madrasa",
+    "label": "Madrasa",
+    "description": "Primary scrolls producer. Deep Quran learning.",
+    "color": 11893848,
+    "branch": "quran_sunnah",
+    "baseCost": { "bricks": 30 },
+    "baseProduction": { "scrolls": 0.6 },
+    "upgradeScale": 1.6
+  },
+  {
+    "kind": "library",
+    "label": "Library",
+    "description": "House of Wisdom motif. Scrolls plus a trickle of dinars.",
+    "color": 7217444,
+    "branch": "golden_age",
+    "baseCost": { "bricks": 50 },
+    "baseProduction": { "scrolls": 1.0, "dinars": 0.2 },
+    "upgradeScale": 1.6
+  },
+  {
+    "kind": "mosque",
+    "label": "Mosque",
+    "description": "Community heart. Dinars via zakat plus a small scroll buff.",
+    "color": 2776215,
+    "branch": "aqeedah",
+    "baseCost": { "bricks": 80, "scrolls": 30 },
+    "baseProduction": { "dinars": 0.8, "scrolls": 0.15 },
+    "upgradeScale": 1.65
+  }
+]

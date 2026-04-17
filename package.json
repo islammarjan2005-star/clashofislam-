@@ -1,0 +1,20 @@
+{
+  "name": "ummah-rising",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Ummah Rising — an isometric city-builder where the city grows because the player grows.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pixi.js": "^8.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "vite": "^5.4.0"
+  }
+}

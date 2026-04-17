@@ -1,0 +1,150 @@
+[
+  {
+    "id": "aq-001",
+    "branch": "aqeedah",
+    "difficulty": 1,
+    "prompt": "How many pillars of Islam are there?",
+    "choices": ["Three", "Four", "Five", "Six"],
+    "answerIndex": 2,
+    "explanation": "There are five pillars of Islam: the Shahadah (declaration of faith), Salah (prayer), Zakat (almsgiving), Sawm (fasting in Ramadan), and Hajj (pilgrimage to Makkah for those who are able).",
+    "sources": ["Sahih al-Bukhari 8", "Sahih Muslim 16"]
+  },
+  {
+    "id": "aq-002",
+    "branch": "aqeedah",
+    "difficulty": 1,
+    "prompt": "Which word in Arabic refers to the oneness of God in Islamic theology?",
+    "choices": ["Tawheed", "Taqwa", "Tawbah", "Tabarruk"],
+    "answerIndex": 0,
+    "explanation": "Tawheed is the central concept of Islamic theology: the absolute oneness and unity of Allah. Taqwa means God-consciousness, Tawbah means repentance, and Tabarruk refers to seeking blessings."
+  },
+  {
+    "id": "aq-003",
+    "branch": "aqeedah",
+    "difficulty": 2,
+    "prompt": "In Islamic tradition, how many names of Allah are commonly enumerated?",
+    "choices": ["33", "77", "99", "124"],
+    "answerIndex": 2,
+    "explanation": "The tradition of Asma ul-Husna, the Beautiful Names of Allah, lists 99 names. A hadith in Sahih al-Bukhari and Sahih Muslim refers to this count, though scholars note these are not an exhaustive list.",
+    "sources": ["Sahih al-Bukhari 2736"]
+  },
+  {
+    "id": "qs-001",
+    "branch": "quran_sunnah",
+    "difficulty": 1,
+    "prompt": "What is the first surah of the Quran?",
+    "choices": ["Al-Baqarah", "Al-Fatihah", "Al-Ikhlas", "An-Nas"],
+    "answerIndex": 1,
+    "explanation": "Surah Al-Fatihah, 'The Opening,' is the first surah of the Quran and is recited in every unit of the daily prayers. It has seven verses."
+  },
+  {
+    "id": "qs-002",
+    "branch": "quran_sunnah",
+    "difficulty": 1,
+    "prompt": "How many surahs are in the Quran?",
+    "choices": ["99", "114", "120", "144"],
+    "answerIndex": 1,
+    "explanation": "The Quran contains 114 surahs (chapters) of varying lengths, from the longest, Al-Baqarah (286 verses), to the shortest, Al-Kawthar (3 verses)."
+  },
+  {
+    "id": "qs-003",
+    "branch": "quran_sunnah",
+    "difficulty": 2,
+    "prompt": "The word 'hadith' refers to which of the following?",
+    "choices": [
+      "A verse of the Quran",
+      "A saying, action, or approval of the Prophet Muhammad",
+      "A ruling issued by a caliph",
+      "A type of Islamic prayer"
+    ],
+    "answerIndex": 1,
+    "explanation": "A hadith is a narration of a saying, action, or tacit approval of the Prophet Muhammad. Hadith collections such as Sahih al-Bukhari and Sahih Muslim are major sources of guidance alongside the Quran."
+  },
+  {
+    "id": "sr-001",
+    "branch": "seerah",
+    "difficulty": 1,
+    "prompt": "In which city was the Prophet Muhammad born?",
+    "choices": ["Madinah", "Makkah", "Ta'if", "Damascus"],
+    "answerIndex": 1,
+    "explanation": "The Prophet Muhammad was born in Makkah around 570 CE. He later migrated to Madinah in the event known as the Hijrah, which marks year 1 of the Islamic calendar."
+  },
+  {
+    "id": "sr-002",
+    "branch": "seerah",
+    "difficulty": 1,
+    "prompt": "What is the name of the migration of the Prophet and his companions from Makkah to Madinah?",
+    "choices": ["Fath", "Hijrah", "Isra", "Mi'raj"],
+    "answerIndex": 1,
+    "explanation": "The Hijrah is the migration from Makkah to Madinah in 622 CE. It marks the start of the Islamic (Hijri) calendar. Fath means conquest, Isra and Mi'raj together refer to the Night Journey."
+  },
+  {
+    "id": "sr-003",
+    "branch": "seerah",
+    "difficulty": 2,
+    "prompt": "Who was the first caliph after the Prophet Muhammad?",
+    "choices": ["Umar ibn al-Khattab", "Uthman ibn Affan", "Ali ibn Abi Talib", "Abu Bakr as-Siddiq"],
+    "answerIndex": 3,
+    "explanation": "Abu Bakr as-Siddiq was the first caliph in Sunni tradition (the first of the Rashidun, the Rightly Guided Caliphs). Shia tradition emphasises the position of Ali ibn Abi Talib as the first Imam; both views are held with care and mutual respect in scholarly discourse."
+  },
+  {
+    "id": "ga-001",
+    "branch": "golden_age",
+    "difficulty": 1,
+    "prompt": "Which 9th-century Muslim scholar's name is the root of the word 'algorithm'?",
+    "choices": ["Ibn Sina", "Al-Khwarizmi", "Ibn al-Haytham", "Al-Biruni"],
+    "answerIndex": 1,
+    "explanation": "Muhammad ibn Musa al-Khwarizmi was a 9th-century polymath based at the House of Wisdom in Baghdad. The word 'algorithm' comes from the Latinisation of his name, 'Algoritmi'. The word 'algebra' comes from 'al-jabr' in the title of his book on equations."
+  },
+  {
+    "id": "ga-002",
+    "branch": "golden_age",
+    "difficulty": 2,
+    "prompt": "Which scholar is best known for his 11th-century Book of Optics, pioneering the scientific method in the study of light and vision?",
+    "choices": ["Ibn Sina", "Al-Razi", "Ibn al-Haytham", "Al-Kindi"],
+    "answerIndex": 2,
+    "explanation": "Ibn al-Haytham (known in Latin as Alhazen) wrote the Kitab al-Manazir, the Book of Optics, in the early 11th century. He argued that vision is due to light entering the eye, and his insistence on experiment-based reasoning profoundly influenced later scientific method."
+  },
+  {
+    "id": "ga-003",
+    "branch": "golden_age",
+    "difficulty": 2,
+    "prompt": "Ibn Sina's medical encyclopaedia was used as a standard teaching text in European universities for centuries. What is its common name?",
+    "choices": ["The Canon of Medicine", "The Book of Healing", "The Book of Cures", "The Compendium"],
+    "answerIndex": 0,
+    "explanation": "Ibn Sina (Avicenna) wrote Al-Qanun fi al-Tibb, the Canon of Medicine, completed in 1025 CE. It remained a foundational medical text in Europe through the 17th century. He also wrote The Book of Healing, a separate work on philosophy and science."
+  },
+  {
+    "id": "fa-001",
+    "branch": "fiqh_akhlaq",
+    "difficulty": 1,
+    "prompt": "In Islamic practice, which month is observed as the month of fasting from dawn to sunset?",
+    "choices": ["Muharram", "Rajab", "Ramadan", "Dhu al-Hijjah"],
+    "answerIndex": 2,
+    "explanation": "Ramadan is the ninth month of the Islamic calendar, observed by Muslims worldwide as a month of fasting (sawm) from dawn until sunset. Fasting in Ramadan is one of the five pillars of Islam."
+  },
+  {
+    "id": "fa-002",
+    "branch": "fiqh_akhlaq",
+    "difficulty": 1,
+    "prompt": "Zakat, one of the pillars of Islam, refers to what?",
+    "choices": [
+      "A voluntary night prayer",
+      "An obligatory annual charity from eligible wealth",
+      "A ritual pilgrimage",
+      "A daily invocation"
+    ],
+    "answerIndex": 1,
+    "explanation": "Zakat is the obligatory annual payment from one's eligible wealth above a minimum threshold (nisab), typically calculated as 2.5% on cash savings and trade goods, distributed to specific categories of recipients named in the Quran. The exact rules vary slightly across the madhahib."
+  },
+  {
+    "id": "fa-003",
+    "branch": "fiqh_akhlaq",
+    "difficulty": 2,
+    "prompt": "What does the Arabic word 'niyyah' refer to in Islamic practice?",
+    "choices": ["Ritual ablution", "Intention", "Declaration", "Repetition"],
+    "answerIndex": 1,
+    "explanation": "Niyyah means 'intention.' A well-known hadith teaches that actions are judged by their intentions. Niyyah precedes acts of worship such as prayer and fasting and is central to Islamic ethics and law.",
+    "sources": ["Sahih al-Bukhari 1", "Sahih Muslim 1907"]
+  }
+]
